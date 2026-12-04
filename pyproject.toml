@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-dispatch-oauth"
+version = "0.0.1"
+description = "Sign-in for MCP servers built on mcp-dispatch: an OAuth 2.1 authorization server with self-registering clients, an allowlist of client hosts and per-user grants. A service package; the host supplies accounts and storage."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Reto Stamm", email = "reto@retostamm.com" }]
+keywords = ["mcp", "mcp-dispatch", "oauth", "authorization"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Repository = "https://github.com/retospect/mcp-dispatch-oauth"
+Changelog = "https://github.com/retospect/mcp-dispatch-oauth/blob/main/CHANGELOG.md"
+
+# 0.0.1 holds no code: the wheel is its metadata. The trial that follows
+# replaces this with its package.
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
